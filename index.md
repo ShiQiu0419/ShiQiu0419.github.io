@@ -53,7 +53,7 @@ IEEE Transactions on Visualization and Computer Graphics (**TVCG**), 2026
 [[arXiv](https://arxiv.org)][[IEEE](https://ieeexplore.ieee.org/document/11705640/)][[project page](https://github.com/rainlee3d/LAGS/)] 
 * **LiverPlan: A Stage-Adaptive Immersive Visual Analytics Framework for Anatomical Liver Surgical Planning**  
 Q Liu, <ins>S Qiu</ins>, X Wu, Y Tong, Y Wang, R Li, J Pei, S Zhao, CW Fu, PA Heng  
-IEEE Visualization and Visual Analytics Conference (**VIS** accepted, to be published in **TVCG**), 2026  
+IEEE Visualization and Visual Analytics Conference (**VIS** \& **TVCG**), 2026  
 [[arXiv](https://arxiv.org/abs/2608.04707)][[IEEE](https://shiqiu0419.github.io/)]
 * **On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation**  
 S Zhang, Z Yan, B Xie, <ins>S Qiu</ins>, M Naseer, N Akhtar, M Shah  
@@ -69,7 +69,7 @@ European Conference on Computer Vision (**ECCV**), 2026
 [[arXiv](https://arxiv.org/abs/2606.26794)][[ECVA](https://shiqiu0419.github.io/)][[project page](https://github.com/RISys-Lab/ReasonCLIP)][[model](https://hf.co/collections/RISys-Lab/reasonclip-models)][[dataset](https://hf.co/collections/RISys-Lab/reasonclip-data)][[benchmark](https://hf.co/datasets/RISys-Lab/RCLIP-Bench)] 
 * **UniLiver: Gradient-Conditioned Unified Model for Multi-target Hepatic Segmentation**  
 Y Qiu, <ins>S Qiu</ins>, PA Heng, CW Fu  
-International Conference on Medical Image Computing and Computer Assisted Intervention (**MICCAI Early Accepted**), 2026  
+International Conference on Medical Image Computing and Computer Assisted Intervention (**MICCAI**), 2026  
 [[MICCAI](https://papers.miccai.org/miccai-2026/1112-Paper1416.html)][[Springer](https://link.springer.com/chapter/10.1007/978-3-032-38085-2_57)][[project page](https://github.com/YueQiu0911/UniLiver)]
 * **Toward Synergistic Learning for Liver Vessel and Couinaud Segmentations**  
 Y Qiu, Y Li, Y Tong, Q Liu, Q Yang, <ins>S Qiu</ins>, PA Heng, CW Fu  
