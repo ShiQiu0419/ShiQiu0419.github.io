@@ -14,6 +14,8 @@ For PhD/MPhil/RA applicants: I currently do not have any plan for the 2027 intak
 For CUHK students: my student consultation hours are from 2:00 PM to 4:00 PM every Tuesday.
 
 ## News
+* One paper conditionally accepted in IEEE VR 2027. (11/2026)
+* Two papers accepted in AAAI 2027. Congrats to Difu! (11/2026)
 * Invited as an Area Chair for ICML 2027. (10/2026)
 * One paper accepted in TVCG. (09/2026)
 * Invited as an Area Chair for ICLR 2027. (08/2026)
