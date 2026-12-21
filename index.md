@@ -7,13 +7,13 @@ layout: default
 
 I am Shi QIU (邱实). Currently, I am working as a Research Assistant Professor at the [Department of Computer Science and Engineering](https://www.cse.cuhk.edu.hk/), the Chinese University of Hong Kong (CUHK). I am also affiliated with CUHK's Institute of Medical Intelligence and XR, led by [Prof. Pheng Ann Heng](http://www.cse.cuhk.edu.hk/~pheng/). Previously, I obtained my PhD degree from ANU (with Data61-CSIRO), under the supervision of [Dr. Saeed Anwar](https://saeed-anwar.github.io/) and [Prof. Nick Barnes](http://users.cecs.anu.edu.au/~nmb/). 
 
-My current research focuses on 3D vision, visualization, human computer interaction, etc. I mainly explore these techniques with AI and Extended Reality (XR), especially for their applications in medical study. 
+My current research focuses on 3D vision, visualization, human-AI interaction, etc. I mainly explore these techniques with AI and Extended Reality (XR), especially for their applications in medical study. 
 
 For PhD/MPhil/RA applicants: I currently do not have any plan for the 2027 intakes, thus may not respond to general inquiries.
 
-For CUHK students: my student consultation hours are from 2:00 PM to 4:00 PM every Tuesday.
-
 ## News
+* Invited as an Area Chair for ACM MM'27. (12/2026)
+* One paper accepted in ICLR 2027. Congrats to Diandian! (12/2026)
 * One paper conditionally accepted in IEEE VR 2027. (11/2026)
 * Two papers accepted in AAAI 2027. Congrats to Difu! (11/2026)
 * Invited as an Area Chair for ICML 2027. (10/2026)
