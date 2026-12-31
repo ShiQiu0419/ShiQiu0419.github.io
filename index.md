@@ -7,7 +7,7 @@ layout: default
 
 I am Shi QIU (邱实). Currently, I am working as a Research Assistant Professor at the [Department of Computer Science and Engineering](https://www.cse.cuhk.edu.hk/), the Chinese University of Hong Kong (CUHK). I am also affiliated with CUHK's Institute of Medical Intelligence and XR, led by [Prof. Pheng Ann Heng](http://www.cse.cuhk.edu.hk/~pheng/). Previously, I obtained my PhD degree from ANU (with Data61-CSIRO), under the supervision of [Dr. Saeed Anwar](https://saeed-anwar.github.io/) and [Prof. Nick Barnes](http://users.cecs.anu.edu.au/~nmb/). 
 
-My current research focuses on 3D vision, visualization, human-AI interaction, etc. I mainly explore these techniques with AI and Extended Reality (XR), especially for their applications in medical study. 
+My current research focuses on 3D vision, visualization, human-AI collaboration, etc. I mainly explore these techniques with AI and Extended Reality (XR), especially for their applications in medical study. 
 
 For PhD/MPhil/RA applicants: I currently do not have any plan for the 2027 intakes, thus may not respond to general inquiries.
 
@@ -32,29 +32,26 @@ For PhD/MPhil/RA applicants: I currently do not have any plan for the 2027 intak
 * My first research work, [GBNet](https://ieeexplore.ieee.org/document/9410405), has been recognized as IEEE Signal Processing Society’s top 25 downloaded articles (09/2024-09/2025) for IEEE Transactions on Multimedia on IEEE Xplore.
 * [EgoHandICL](https://arxiv.org/abs/2601.19850) accepted in ICLR 2026. Congrats to Binzhu! (01/2026)
 * Two posters accepted in IEEE VR 2026. (01/2026)
-* One paper accepted in NeurIPS 2025. (09/2025)
-* Invited as an Area Chair for ICLR 2026. (09/2025)
-* One paper accepted in ACM MM'25. (07/2025)
-* One paper accepted in ICCV 2025. (06/2025)
-* One paper accepted in IEEE VIS 2025. (06/2025)
-* One paper accepted in IROS 2025. (06/2025)
-* [LLM Overview](https://dl.acm.org/doi/10.1145/3744746) accepted in ACM TIST. (05/2025)
-* One paper early accepted & Oral in MICCAI 2025. (05/2025)  
-* One paper accepted in CVPR 2025. (03/2025)
-* Invited as an Area Chair for ACM MM'25. (02/2025)
-* Invited as an Area Chair for MICCAI 2025. (01/2025)  
 * ...
 
 ## Recent Publications   
 Profile Links: [Google Scholar](https://scholar.google.com/citations?user=OPNVthUAAAAJ), [CUHK CSE](https://www.cse.cuhk.edu.hk/people/faculty/shi-qiu/)
+* **GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization**  
+D Tan, C Li, B Xie, Y Tong, Q Dou, <ins>S Qiu</ins>
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027  
+[[arXiv](https://arxiv.org/abs/2612.32084)]
+* **PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting**  
+C Li, K Chen, <ins>S Qiu</ins>, JYK Chan, Q Dou
+AAAI Conference on Artificial Intelligence (**AAAI**), 2027  
+[[arXiv](https://arxiv.org/abs/2612.26152)][[project page](https://chengkunli96.github.io/PuzzleGS/)] 
 * **Label-aware Gaussian Splatting for Medical Volume Visualization in Mixed Reality**  
 R Li, C Li, Y Tong, <ins>S Qiu</ins>, CW Fu, PA Heng  
 IEEE Transactions on Visualization and Computer Graphics (**TVCG**), 2026  
-[[arXiv](https://arxiv.org)][[IEEE](https://ieeexplore.ieee.org/document/11705640/)][[project page](https://github.com/rainlee3d/LAGS/)] 
+[[IEEE](https://ieeexplore.ieee.org/document/11705640/)][[project page](https://github.com/rainlee3d/LAGS/)] 
 * **LiverPlan: A Stage-Adaptive Immersive Visual Analytics Framework for Anatomical Liver Surgical Planning**  
 Q Liu, <ins>S Qiu</ins>, X Wu, Y Tong, Y Wang, R Li, J Pei, S Zhao, CW Fu, PA Heng  
 IEEE Visualization and Visual Analytics Conference (**VIS** \& **TVCG**), 2026  
-[[arXiv](https://arxiv.org/abs/2608.04707)][[IEEE](https://shiqiu0419.github.io/)]
+[[arXiv](https://arxiv.org/abs/2608.04707)][[IEEE](https://ieeexplore.ieee.org/abstract/document/11868200)]
 * **On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation**  
 S Zhang, Z Yan, B Xie, <ins>S Qiu</ins>, M Naseer, N Akhtar, M Shah  
 ACM International Conference on Multimedia (**ACM MM**), 2026  
