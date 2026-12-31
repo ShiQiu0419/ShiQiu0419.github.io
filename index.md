@@ -37,11 +37,11 @@ For PhD/MPhil/RA applicants: I currently do not have any plan for the 2027 intak
 ## Recent Publications   
 Profile Links: [Google Scholar](https://scholar.google.com/citations?user=OPNVthUAAAAJ), [CUHK CSE](https://www.cse.cuhk.edu.hk/people/faculty/shi-qiu/)
 * **GeoTexGS: Geometry-Anchored Textured Gaussian Splatting for Cinematic Medical Visualization**  
-D Tan, C Li, B Xie, Y Tong, Q Dou, <ins>S Qiu</ins>
+D Tan, C Li, B Xie, Y Tong, Q Dou, <ins>S Qiu</ins> <br> 
 AAAI Conference on Artificial Intelligence (**AAAI**), 2027  
 [[arXiv](https://arxiv.org/abs/2612.32084)]
 * **PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting**  
-C Li, K Chen, <ins>S Qiu</ins>, JYK Chan, Q Dou
+C Li, K Chen, <ins>S Qiu</ins>, JYK Chan, Q Dou <br>
 AAAI Conference on Artificial Intelligence (**AAAI**), 2027  
 [[arXiv](https://arxiv.org/abs/2612.26152)][[project page](https://chengkunli96.github.io/PuzzleGS/)] 
 * **Label-aware Gaussian Splatting for Medical Volume Visualization in Mixed Reality**  
