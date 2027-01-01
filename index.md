@@ -50,7 +50,7 @@ IEEE Transactions on Visualization and Computer Graphics (**TVCG**), 2026
 [[IEEE](https://ieeexplore.ieee.org/document/11705640/)][[project page](https://github.com/rainlee3d/LAGS/)] 
 * **LiverPlan: A Stage-Adaptive Immersive Visual Analytics Framework for Anatomical Liver Surgical Planning**  
 Q Liu, <ins>S Qiu</ins>, X Wu, Y Tong, Y Wang, R Li, J Pei, S Zhao, CW Fu, PA Heng  
-IEEE Visualization and Visual Analytics Conference (**VIS** \& **TVCG**), 2026  
+IEEE Visualization and Visual Analytics Conference (**VIS** & **TVCG**), 2026  
 [[arXiv](https://arxiv.org/abs/2608.04707)][[IEEE](https://ieeexplore.ieee.org/abstract/document/11868200)]
 * **On the Limitations of Cross-Lingual Consistency in Multilingual Text-to-image Generation**  
 S Zhang, Z Yan, B Xie, <ins>S Qiu</ins>, M Naseer, N Akhtar, M Shah  
